@@ -99,13 +99,13 @@ k_total = k₁' + k₂'                [min⁻¹]
 
 For this pseudo-first-order parallel system, exact closed-form solutions exist — no numerical integration required:
 
-$$[\text{Toluene}](t) = [\text{Toluene}]_0 \cdot e^{-k_{total} \cdot t}$$
+$$\text{Toluene}(t) = \text{Toluene}_0 \cdot e^{-k_{total} \cdot t}$$
 
-$$[\text{ortho}](t) = [\text{Toluene}]_0 \cdot \frac{k_1'}{k_{total}} \cdot \left(1 - e^{-k_{total} \cdot t}\right)$$
+$$\text{ortho}(t) = \text{Toluene}_0 \cdot \frac{k_1'}{k_{total}} \cdot \left(1 - e^{-k_{total} \cdot t}\right)$$
 
-$$[\text{para}](t) = [\text{Toluene}]_0 \cdot \frac{k_2'}{k_{total}} \cdot \left(1 - e^{-k_{total} \cdot t}\right)$$
+$$\text{para}(t) = \text{Toluene}_0 \cdot \frac{k_2'}{k_{total}} \cdot \left(1 - e^{-k_{total} \cdot t}\right)$$
 
-$$X(t) = \frac{[\text{Toluene}]_0 - [\text{Toluene}](t)}{[\text{Toluene}]_0}$$
+$$X(t) = \frac{\text{Toluene}_0 - \text{Toluene}(t)}{\text{Toluene}_0}$$
 
 $$S = \frac{k_1'}{k_2'} = \frac{k_1}{k_2} \quad \text{(constant with time — depends only on T)}$$
 
@@ -232,7 +232,7 @@ For each (T, t) pair, using k_total(T) from Investigation 1:
 Conversion(T,t) = ([Toluene]₀ − [Toluene](T,t)) / [Toluene]₀
 ```
 
-**Mass balance check:** Verify that $[Toluene](T,t) + [ortho](T,t) + [para](T,t) = 2.0 M$ at every grid point. Any deviation greater than 0.01% indicates a formula error. Fix it before building the economic grids — errors here propagate into revenue and profit.
+**Mass balance check:** Verify that $Toluene(T,t) + ortho(T,t) + para(T,t) = 2.0 M$ at every grid point. Any deviation greater than 0.01% indicates a formula error. Fix it before building the economic grids — errors here propagate into revenue and profit.
 
 Also plot concentration profiles vs. time at three temperatures (one low, one moderate, one near the safety limit) to see the characteristic kinetic behavior at different operating conditions.
 
